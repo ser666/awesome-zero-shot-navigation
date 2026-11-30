@@ -10,19 +10,19 @@
 
 > 🤖 **Use it from an AI agent (MCP) / CLI / Zotero → see [**SERVICE.md**](SERVICE.md)**
 
-<a href="https://ser666.github.io/awesome-zero-shot-navigation/"><img src="https://img.shields.io/badge/papers-1051-0984e3?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Papers"></a> <img src="https://img.shields.io/badge/Top%20venues-109-b0522c?style=for-the-badge" alt="Top venues"> <img src="https://img.shields.io/badge/with%20code-192-0f9d58?style=for-the-badge&logo=github" alt="with code"> <a href="https://github.com/ser666/awesome-zero-shot-navigation/actions"><img src="https://img.shields.io/badge/auto--updated%20weekly-2f6fb2?style=for-the-badge&logo=githubactions&logoColor=white" alt="Auto-updated weekly"></a> <img src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge" alt="MIT">
+<a href="https://ser666.github.io/awesome-zero-shot-navigation/"><img src="https://img.shields.io/badge/papers-1077-0984e3?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Papers"></a> <img src="https://img.shields.io/badge/Top%20venues-110-b0522c?style=for-the-badge" alt="Top venues"> <img src="https://img.shields.io/badge/with%20code-195-0f9d58?style=for-the-badge&logo=github" alt="with code"> <a href="https://github.com/ser666/awesome-zero-shot-navigation/actions"><img src="https://img.shields.io/badge/auto--updated%20weekly-2f6fb2?style=for-the-badge&logo=githubactions&logoColor=white" alt="Auto-updated weekly"></a> <img src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge" alt="MIT">
 
 ---
 
 ## 📊 Stats
 
-- **Total papers**: **1051**
-- **New in the last 30 days**: **140**
-- **Published at top venues** (CCF-A / major robotics): **109**
-- **With PDF**: 789 ｜ **with code**: 192 ｜ **with project page**: 88
+- **Total papers**: **1077**
+- **New in the last 30 days**: **132**
+- **Published at top venues** (CCF-A / major robotics): **110**
+- **With PDF**: 812 ｜ **with code**: 195 ｜ **with project page**: 90
 - **Categories**: 10
-- **Sources**: crossref (242), huggingface (2), openalex (848), openreview (51)
-- **Last updated**: 2026-11-23 11:07 UTC
+- **Sources**: crossref (248), huggingface (3), openalex (865), openreview (51)
+- **Last updated**: 2026-11-30 11:59 UTC
 
 ## 🏷 How to read an entry
 
@@ -37,16 +37,16 @@
 
 ## 🗂 Contents
 
-- [Object-Goal Navigation (ObjectNav)](#objectnav) — 191 papers
-- [Vision-and-Language Navigation (VLN)](#vln) — 208 papers
-- [Aerial VLN](#aerial-vln) — 141 papers
-- [Semantic & Open-Vocabulary Navigation](#semantic-nav) — 72 papers
+- [Object-Goal Navigation (ObjectNav)](#objectnav) — 193 papers
+- [Vision-and-Language Navigation (VLN)](#vln) — 218 papers
+- [Aerial VLN](#aerial-vln) — 148 papers
+- [Semantic & Open-Vocabulary Navigation](#semantic-nav) — 73 papers
 - [Image & Point-Goal Navigation](#image-goal) — 36 papers
 - [Multi-Object Navigation](#multi-object) — 21 papers
-- [Social Navigation](#social-nav) — 65 papers
+- [Social Navigation](#social-nav) — 67 papers
 - [Exploration](#exploration) — 30 papers
-- [LLM / VLM Navigation Agents](#llm-agents) — 118 papers
-- [Other](#other) — 169 papers
+- [LLM / VLM Navigation Agents](#llm-agents) — 121 papers
+- [Other](#other) — 170 papers
 - [Related lists & tools](#-related-lists--tools)
 - [How it works / Contributing](#-about)
 
@@ -54,7 +54,7 @@
 
 <a id="objectnav"></a>
 
-## Object-Goal Navigation (ObjectNav) (191)
+## Object-Goal Navigation (ObjectNav) (193)
 
 ### 2027
 
@@ -67,10 +67,14 @@
 
 - [2026] [Neurocomputing 2026] [AnchorNav: Training-free object-goal navigation via anchor co-verification and semantic spatial priors](https://doi.org/10.1016/j.neucom.2026.134929)  
   <a href="https://doi.org/10.1016/j.neucom.2026.134929"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Dai, Mingyu, Huang, ChenXi, Zheng, Boyuan et al. · ⭐ 1
+- [2026] [Robot learning. 2026] [HospNav: failure-aware open-vocabulary hospital service robot navigation in annotated maps](https://doi.org/10.55092/rl20260028)  
+  <a href="https://pdf.elspublishing.com/paper/journal/open/RL/2026/rl20260028.pdf"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.55092/rl20260028"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Weifan Zhang, Yunxi Tang, Yun-Hui Liu et al. · 🔓 OA
+- [2026] [arXiv] [SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://doi.org/10.48550/arxiv.2611.29912)  
+  <a href="https://arxiv.org/pdf/2611.29912"><img src="https://img.shields.io/badge/arXiv%202611.29912-b31b1b" alt="arXiv 2611.29912"></a> <a href="https://zju3dv.github.io/SuperNav-1.5/"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://doi.org/10.48550/arxiv.2611.29912"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Jiarui Guo, Jinkai Zhang, Yuanhong Yu et al. · 🔓 OA
 - [2026] [arXiv] [Sim-to-Real Room-Mediated Object-Goal Navigation with ROS 2 and Nav2](https://doi.org/10.48550/arxiv.2611.19720)  
   <a href="https://arxiv.org/pdf/2611.19720"><img src="https://img.shields.io/badge/arXiv%202611.19720-b31b1b" alt="arXiv 2611.19720"></a> <a href="https://github.com/Matthew-K-Chua/rpv-ros2-bridge"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/Matthew-K-Chua/rpv-ros2-bridge?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.48550/arxiv.2611.19720"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Matthew Chua, Adam Scicluna, Gavin Paul · 🔓 OA
 - [2026] [arXiv] [ERA: Error-Resistant Autonomous Object Navigation with Predicted Depth](https://doi.org/10.48550/arxiv.2611.17730)  
-  <a href="https://arxiv.org/pdf/2611.17730"><img src="https://img.shields.io/badge/arXiv%202611.17730-b31b1b" alt="arXiv 2611.17730"></a> <a href="https://doi.org/10.48550/arxiv.2611.17730"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Shunyang Huang, Shuo Wang, Wenyuan Xie et al. · 🔓 OA
+  <a href="https://arxiv.org/pdf/2611.17730"><img src="https://img.shields.io/badge/arXiv%202611.17730-b31b1b" alt="arXiv 2611.17730"></a> <a href="https://doi.org/10.48550/arxiv.2611.17730"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Shunyang Huang, Shuo Wang, Wenyuan Xie et al. · ⭐ 1 · 🔓 OA
 - [2026] [arXiv] [Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments](https://doi.org/10.48550/arxiv.2611.15093)  
   <a href="https://arxiv.org/pdf/2611.15093"><img src="https://img.shields.io/badge/arXiv%202611.15093-b31b1b" alt="arXiv 2611.15093"></a> <a href="https://doi.org/10.48550/arxiv.2611.15093"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yuxuan Feng, Fujing Xie, Sören Schwertfeger et al. · 🔓 OA
 - [2026] [arXiv] [CPNav: Calibrated Vision-Language Navigation for Object-Goal Search in Unseen Environments](https://doi.org/10.48550/arxiv.2611.10366)  
@@ -126,7 +130,7 @@
 - [2026] [arXiv] [RTNav: Towards Real-Time Zero-Shot Object Navigation](https://doi.org/10.48550/arxiv.2608.26496)  
   <a href="https://arxiv.org/pdf/2608.26496"><img src="https://img.shields.io/badge/arXiv%202608.26496-b31b1b" alt="arXiv 2608.26496"></a> <a href="https://github.com/generalroboticslab/RTNav"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/generalroboticslab/RTNav?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.48550/arxiv.2608.26496"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Easop Lee, Lingyu Zhang, Boyuan Chen · 🔓 OA
 - [2026] [**IJCV 2026**] [TopV-Nav: Unlocking the Top-View Spatial Reasoning Potential of MLLM for Zero-Shot Object Navigation](https://doi.org/10.1007/s11263-026-02996-9)  
-  <a href="https://arxiv.org/pdf/2411.16425"><img src="https://img.shields.io/badge/arXiv%202411.16425-b31b1b" alt="arXiv 2411.16425"></a> <a href="https://doi.org/10.1007/s11263-026-02996-9"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Linqing Zhong, Chen Gao, Zihan Ding et al. · ⭐ 39 · 🔓 OA
+  <a href="https://arxiv.org/pdf/2411.16425"><img src="https://img.shields.io/badge/arXiv%202411.16425-b31b1b" alt="arXiv 2411.16425"></a> <a href="https://doi.org/10.1007/s11263-026-02996-9"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Linqing Zhong, Chen Gao, Zihan Ding et al. · ⭐ 40 · 🔓 OA
 - [2026] [arXiv] [SAP-Nav: Spatial Semantic Representation Meets Active Perception for Hierarchical Open-Vocabulary Object Navigation](https://doi.org/10.48550/arxiv.2608.12707)  
   <a href="https://arxiv.org/pdf/2608.12707"><img src="https://img.shields.io/badge/arXiv%202608.12707-b31b1b" alt="arXiv 2608.12707"></a> <a href="https://doi.org/10.48550/arxiv.2608.12707"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Xuetong Pei, Jian Liu, Vidura Munasinghe et al. · 🔓 OA
 - [2026] [arXiv] [AECNav: Active Evidence Consolidation for Efficient Zero-Shot Open-Vocabulary Object Navigation](https://doi.org/10.48550/arxiv.2608.10817)  
@@ -283,7 +287,7 @@
 - [2025] [arXiv] [WMNav: Integrating Vision-Language Models into World Models for Object Goal Navigation](https://doi.org/10.1109/iros60139.2025.11246684)  
   <a href="https://arxiv.org/pdf/2503.02247"><img src="https://img.shields.io/badge/arXiv%202503.02247-b31b1b" alt="arXiv 2503.02247"></a> <a href="https://b0b8k1ng.github.io/WMNav/"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://doi.org/10.1109/iros60139.2025.11246684"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Dujun Nie, Xianda Guo, Yiqun Duan et al. · ⭐ 12 · 🔓 OA
 - [2025] [**ICCV 2025**] [Function-Centric Bayesian Network for Zero-Shot Object Goal Navigation](https://doi.org/10.1109/iccv51701.2025.01816)  
-  <a href="https://doi.org/10.1109/iccv51701.2025.01816"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Zhang, Sixian, Yu, Xinyao, Song, Xinhang et al. · ⭐ 8
+  <a href="https://doi.org/10.1109/iccv51701.2025.01816"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Zhang, Sixian, Yu, Xinyao, Song, Xinhang et al. · ⭐ 10
 - [2025] [CogNav: Cognitive Process Modeling for Object Goal Navigation with LLMs](https://doi.org/10.1109/iccv51701.2025.00891)  
   <a href="https://arxiv.org/pdf/2412.10439"><img src="https://img.shields.io/badge/arXiv%202412.10439-b31b1b" alt="arXiv 2412.10439"></a> <a href="https://doi.org/10.1109/iccv51701.2025.00891"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yihan Cao, Jiazhao Zhang, Zhinan Yu et al. · ⭐ 8 · 🔓 OA
 - [2025] [arXiv] [Advancing Object-Goal Navigation through LLM-enhanced Object Affinities Transfer](https://doi.org/10.1109/iros60139.2025.11247308)  
@@ -337,7 +341,7 @@
 - [2025] [arXiv] [SD-OVON: A Semantics-aware Dataset and Benchmark Generation Pipeline for Open-Vocabulary Object Navigation in Dynamic Scenes](https://doi.org/10.48550/arxiv.2505.18881)  
   <a href="https://arxiv.org/pdf/2505.18881"><img src="https://img.shields.io/badge/arXiv%202505.18881-b31b1b" alt="arXiv 2505.18881"></a> <a href="https://doi.org/10.48550/arxiv.2505.18881"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Dicong Qiu, You, Jiadi, Zeying Gong et al. · 🔓 OA
 - [2025] [**ICRA 2025**] [Multi-Floor Zero-Shot Object Navigation Policy](https://doi.org/10.1109/icra55743.2025.11128607)  
-  <a href="https://arxiv.org/pdf/2409.10906"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1109/icra55743.2025.11128607"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Zhang, Lingfeng, Wang, Hao, Xiao, Erjia et al. · ⭐ 36 · 🔓 OA
+  <a href="https://arxiv.org/pdf/2409.10906"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1109/icra55743.2025.11128607"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Zhang, Lingfeng, Wang, Hao, Xiao, Erjia et al. · ⭐ 37 · 🔓 OA
 - [2025] [2025 40th Youth Academic Annual Conference … 2025] [Integrating Semantic Priors in Vision-Language Frontier Maps for Zero-Shot Object Navigation](https://doi.org/10.1109/yac66630.2025.11149837)  
   <a href="https://doi.org/10.1109/yac66630.2025.11149837"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Zhao, Qian, Han, Jinhui, Xu, Mao et al.
 - [2025] [arXiv] [CL-CoTNav: Closed-Loop Hierarchical Chain-of-Thought for Zero-Shot Object-Goal Navigation with Vision-Language Models](https://doi.org/10.48550/arxiv.2504.09000)  
@@ -446,7 +450,7 @@
 - [2022] [arXiv] [Structured Exploration Through Instruction Enhancement for Object Navigation](https://doi.org/10.48550/arxiv.2211.08467)  
   <a href="https://arxiv.org/pdf/2211.08467"><img src="https://img.shields.io/badge/arXiv%202211.08467-b31b1b" alt="arXiv 2211.08467"></a> <a href="https://doi.org/10.48550/arxiv.2211.08467"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Matthias Hutsebaut-Buysse, Kevin Mets, Tom De Schepper et al. · ⭐ 1 · 🔓 OA
 - [2022] [**IROS 2022**] [Navigating to Objects in Unseen Environments by Distance Prediction](https://doi.org/10.1109/iros47612.2022.9981766)  
-  <a href="https://arxiv.org/pdf/2202.03735"><img src="https://img.shields.io/badge/arXiv%202202.03735-b31b1b" alt="arXiv 2202.03735"></a> <a href="https://doi.org/10.1109/iros47612.2022.9981766"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Minzhao Zhu, Binglei Zhao, Tao Kong · ⭐ 49 · 🔓 OA
+  <a href="https://arxiv.org/pdf/2202.03735"><img src="https://img.shields.io/badge/arXiv%202202.03735-b31b1b" alt="arXiv 2202.03735"></a> <a href="https://doi.org/10.1109/iros47612.2022.9981766"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Minzhao Zhu, Binglei Zhao, Tao Kong · ⭐ 51 · 🔓 OA
 - [2022] [arXiv] [Object Goal Navigation using Data Regularized Q-Learning](https://doi.org/10.48550/arxiv.2208.13009)  
   <a href="https://arxiv.org/pdf/2208.13009"><img src="https://img.shields.io/badge/arXiv%202208.13009-b31b1b" alt="arXiv 2208.13009"></a> <a href="https://doi.org/10.48550/arxiv.2208.13009"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Nandiraju Gireesh, D. A. Sasi Kiran, Snehasis Banerjee et al. · ⭐ 10 · 🔓 OA
 
@@ -462,7 +466,7 @@
 
 <a id="vln"></a>
 
-## Vision-and-Language Navigation (VLN) (208)
+## Vision-and-Language Navigation (VLN) (218)
 
 ### 2027
 
@@ -471,6 +475,26 @@
 
 ### 2026
 
+- [2026] [Journal of Computer Science and Frontier Te… 2026] [Open-Vocabulary Semantic Landmark Mapping for Language-Guided Robot Navigation](https://doi.org/10.63313/jcsft.2007)  
+  <a href="https://doi.org/10.63313/jcsft.2007"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · JOSEPH EPHRAIM, BIKIE DIELE
+- [2026] [arXiv] [Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output](https://doi.org/10.48550/arxiv.2611.34561)  
+  <a href="https://arxiv.org/pdf/2611.34561"><img src="https://img.shields.io/badge/arXiv%202611.34561-b31b1b" alt="arXiv 2611.34561"></a> <a href="https://doi.org/10.48550/arxiv.2611.34561"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Reshad Ul Karim, Syeda Maliha Tabassum, Md. Khalilur Rhaman et al. · 🔓 OA
+- [2026] [arXiv] [Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation](https://doi.org/10.48550/arxiv.2611.34249)  
+  <a href="https://arxiv.org/pdf/2611.34249"><img src="https://img.shields.io/badge/arXiv%202611.34249-b31b1b" alt="arXiv 2611.34249"></a> <a href="https://marslab-navigent.github.io/navigent.github.io/"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://github.com/MarsLab-Navigent/Navigent"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/MarsLab-Navigent/Navigent?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.48550/arxiv.2611.34249"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Xinyu Zhou, 蔡维仁, Yitong Chen et al. · 🔓 OA
+- [2026] [arXiv] [Verify then Steer: Progress Hallucination-Aware Recovery for Continuous Vision-and-Language Navigation](https://doi.org/10.48550/arxiv.2611.32400)  
+  <a href="https://arxiv.org/pdf/2611.32400"><img src="https://img.shields.io/badge/arXiv%202611.32400-b31b1b" alt="arXiv 2611.32400"></a> <a href="https://doi.org/10.48550/arxiv.2611.32400"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Jiewen Hou, Guanxiang Qi, Meina Kan et al. · 🔓 OA
+- [2026] [arXiv] [PoseVLN: Learning Geometric State Evolution for Vision-Language Navigation](https://doi.org/10.48550/arxiv.2611.32218)  
+  <a href="https://arxiv.org/pdf/2611.32218"><img src="https://img.shields.io/badge/arXiv%202611.32218-b31b1b" alt="arXiv 2611.32218"></a> <a href="https://doi.org/10.48550/arxiv.2611.32218"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Pengyu Hou, Mingfei Han, Haihong Hao et al. · 🔓 OA
+- [2026] [arXiv] [Seeing Together, Acting Apart: Shared Environmental Understanding for Multi-Robot Navigation](https://doi.org/10.48550/arxiv.2611.30310)  
+  <a href="https://arxiv.org/pdf/2611.30310"><img src="https://img.shields.io/badge/arXiv%202611.30310-b31b1b" alt="arXiv 2611.30310"></a> <a href="https://doi.org/10.48550/arxiv.2611.30310"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Haihong Hao, Lei Chen, Mingfei Han et al. · 🔓 OA
+- [2026] [arXiv] [WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling](https://doi.org/10.48550/arxiv.2611.28553)  
+  <a href="https://arxiv.org/pdf/2611.28553"><img src="https://img.shields.io/badge/arXiv%202611.28553-b31b1b" alt="arXiv 2611.28553"></a> <a href="https://doi.org/10.48550/arxiv.2611.28553"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Xuan Yao, Jiahao Zhang, Rongjunchen Zhang et al. · 🔓 OA
+- [2026] [arXiv] [NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation](https://doi.org/10.48550/arxiv.2611.27499)  
+  <a href="https://arxiv.org/pdf/2611.27499"><img src="https://img.shields.io/badge/arXiv%202611.27499-b31b1b" alt="arXiv 2611.27499"></a> <a href="https://doi.org/10.48550/arxiv.2611.27499"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Guangzhao Dai, Guoxin Lian, Shuo Wang et al. · 🔓 OA
+- [2026] [arXiv] [Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation](https://doi.org/10.48550/arxiv.2611.27418)  
+  <a href="https://arxiv.org/pdf/2611.27418"><img src="https://img.shields.io/badge/arXiv%202611.27418-b31b1b" alt="arXiv 2611.27418"></a> <a href="https://doi.org/10.48550/arxiv.2611.27418"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Kangyi Wu, Pengna Li, Yucheng Wang et al. · 🔓 OA
+- [2026] [arXiv] [NavTTT: Adaptive Parametric Memory via Hierarchical Test-Time Training for Vision-and-Language Navigation](https://doi.org/10.48550/arxiv.2611.27219)  
+  <a href="https://arxiv.org/pdf/2611.27219"><img src="https://img.shields.io/badge/arXiv%202611.27219-b31b1b" alt="arXiv 2611.27219"></a> <a href="https://doi.org/10.48550/arxiv.2611.27219"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Xiaoyu Luo, Chengxing Lin, Jiaxin Huang et al. · 🔓 OA
 - [2026] [arXiv] [Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation](https://doi.org/10.48550/arxiv.2611.25587)  
   <a href="https://arxiv.org/pdf/2611.25587"><img src="https://img.shields.io/badge/arXiv%202611.25587-b31b1b" alt="arXiv 2611.25587"></a> <a href="https://doi.org/10.48550/arxiv.2611.25587"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Weile Gong, Zijian Lu, Jiahao Zheng et al. · 🔓 OA
 - [2026] [arXiv] [Vision-Language Grounded Semantic Navigation for Autonomous Mobile Robots](https://doi.org/10.48550/arxiv.2611.20558)  
@@ -486,7 +510,7 @@
 - [2026] [**ACM MM 2026**] [Generative 3D Gaussian World Models for Look-Ahead Planning in Vision-Language Navigation](https://doi.org/10.1145/3767308.3835720)  
   <a href="https://doi.org/10.1145/3767308.3835720"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://github.com/dmhappy/Gen3DGauss"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/dmhappy/Gen3DGauss?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.1145/3767308.3835720"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Dongming Zhou, Jinsheng Deng, Qiumei Li et al. · 🔓 OA
 - [2026] [**ACM MM 2026**] [SpaAct: Spatially-Activated Transition Learning with Curriculum Adaptation for Vision-Language Navigation](https://doi.org/10.1145/3767308.3835980)  
-  <a href="https://doi.org/10.1145/3767308.3835980"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1145/3767308.3835980"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Pengna Li, Kangyi Wu, Shaoqing Xu et al. · ⭐ 5 · 🔓 OA
+  <a href="https://doi.org/10.1145/3767308.3835980"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1145/3767308.3835980"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Pengna Li, Kangyi Wu, Shaoqing Xu et al. · ⭐ 7 · 🔓 OA
 - [2026] [**ACM MM 2026**] [Long-Horizon Vision-Language Navigation by Memory Editing](https://doi.org/10.1145/3767308.3835854)  
   <a href="https://doi.org/10.1145/3767308.3835854"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1145/3767308.3835854"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Mengmeng Ding, Xingyu Xie, Haoxiang Shi et al. · 🔓 OA
 - [2026] [**ACM MM 2026**] [SHIFT: Step-wise History-aware Instruction Focus Tracking for Vision-and-Language Navigation](https://doi.org/10.1145/3767308.3836249)  
@@ -751,22 +775,8 @@
   <a href="https://doi.org/10.1109/tcsvt.2026.3651320"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Shuai Yuan, Huaxiang Zhang, Li Liu et al.
 - [2026] [Computing and Informatics 2026] [Manifold-Aware Historical Topology Mapping for Foundation Model-Based Robotic Navigation](https://doi.org/10.31577/cai_2026_2_488)  
   <a href="https://www.cai.sk/ojs/index.php/cai/article/download/2026_2_488/1411"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.31577/cai_2026_2_488"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Haibo Li, Zesheng Zhan, Yaming Yang et al. · 🔓 OA
-- [2026] [**TPAMI 2026**] [Towards a Causally-inspired Evolving World Model for Vision-and-Language Navigation in Continuous Environments](https://doi.org/10.1109/tpami.2026.3728426)  
-  <a href="https://github.com/Feliciaxyao/E-CWM"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/Feliciaxyao/E-CWM?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.1109/tpami.2026.3728426"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Xuan Yao, Junyu Gao, Changsheng Xu
-- [2026] [DR-NTU (Nanyang Technological University) 2026] [Semantic navigation using deep reinforcement learning for mobile robot](https://hdl.handle.net/10356/214085)  
-  · Yifan Xu
-- [2026] [IRIS UNIMORE (University of Modena and Regg… 2026] [ExplaiNavility: Interpretable Vision-and-Language Navigation with Reasoning Supervision](https://hdl.handle.net/11380/1415608)  
-  <a href="https://iris.unimore.it/bitstream/11380/1415608/1/2026_ECCVW_ExplaiNavility.pdf"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a>  · William Raccagni, Niyati Rawal, Marcella Cornia et al. · 🔓 OA
-- [2026] [TMM 2026] [ReliableNav: Uncertainty-Aware Zero-Shot Vision-Language Navigation in Continuous Environments](https://doi.org/10.1109/tmm.2026.3726310)  
-  <a href="https://doi.org/10.1109/tmm.2026.3726310"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Shi, Zhanbo, Zhang, Lin, Zhao, Shengjie et al.
-- [2026] [Vision-and-Language Navigation for Human–Robot Collaboration: A Comprehensive Survey](https://doi.org/10.2139/ssrn.7021520)  
-  <a href="https://doi.org/10.2139/ssrn.7021520"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · YAKOLLI, NIVEDAN
-- [2026] [Under review] [AdaNav: Adaptive Reasoning with Uncertainty for Vision-Language Navigation](https://openreview.net/forum?id=Rr8gAjB1dX)  
-  <a href="https://openreview.net/pdf?id=Rr8gAjB1dX"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a>  · Xin Ding, Jianyu Wei, Yifan Yang et al. · 🔓 OA
-- [2026] [Under review] [From End-to-End to Step-by-Step: learning Composable Navigation Primitives for Vision-Language Navigation](https://openreview.net/forum?id=9ktF3pwXi8)  
-  <a href="https://openreview.net/pdf?id=9ktF3pwXi8"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a>  · Yang Chen, Xiaohan Yi, Jiang Bian et al. · 🔓 OA
-- [2026] [Under review] [Learning Goal-Oriented Language-Guided Navigation with Self-Improving Demonstrations at Scale](https://openreview.net/forum?id=wvT56qK50w)  
-  <a href="https://openreview.net/pdf?id=wvT56qK50w"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a>  · Songze Li, Zun Wang, Gengze Zhou et al. · 🔓 OA
+
+*…and 8 more — see the [web browser](https://ser666.github.io/awesome-zero-shot-navigation/).*
 
 ### 2025
 
@@ -907,15 +917,27 @@
 
 <a id="aerial-vln"></a>
 
-## Aerial VLN (141)
+## Aerial VLN (148)
 
 ### 2027
 
 - [2027] [PR 2027] [AeroVerse-SkyNav: Neuroscience-inspired unified vision-language-action model for UAV embodied navigation in open urban environments](https://doi.org/10.1016/j.patcog.2026.115162)  
   <a href="https://doi.org/10.1016/j.patcog.2026.115162"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Liu, Youzhi, Yao, Fanglong, Zhang, Wenyi et al.
+- [2027] [Computers, materials & continua/Computers, … 2027] [GenAI-Nav: Large-Multimodal-Model-Assisted Autonomous Navigation and Mission Reasoning for UAVs](https://doi.org/10.32604/cmc.2026.088573)  
+  <a href="https://www.techscience.com/cmc/online/detail/28907/20261103161953_66824.pdf"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.32604/cmc.2026.088573"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Akmalbek Abdusalomov, Jasur Usmonovich Sevinov, Mukhriddin Mukhiddinov et al. · 🔓 OA
 
 ### 2026
 
+- [2026] [arXiv] [End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation](https://doi.org/10.48550/arxiv.2611.34046)  
+  <a href="https://arxiv.org/pdf/2611.34046"><img src="https://img.shields.io/badge/arXiv%202611.34046-b31b1b" alt="arXiv 2611.34046"></a> <a href="https://doi.org/10.48550/arxiv.2611.34046"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Simone Nascivera, Ismail Geles, Davide Scaramuzza · 🔓 OA
+- [2026] [arXiv] [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://doi.org/10.48550/arxiv.2611.34115)  
+  <a href="https://arxiv.org/pdf/2611.34115"><img src="https://img.shields.io/badge/arXiv%202611.34115-b31b1b" alt="arXiv 2611.34115"></a> <a href="https://doi.org/10.48550/arxiv.2611.34115"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Jitai Hao, Liangxing Yang, Zhenyang Li et al. · 🔓 OA
+- [2026] [arXiv] [SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search](https://doi.org/10.48550/arxiv.2611.34485)  
+  <a href="https://arxiv.org/pdf/2611.34485"><img src="https://img.shields.io/badge/arXiv%202611.34485-b31b1b" alt="arXiv 2611.34485"></a> <a href="https://doi.org/10.48550/arxiv.2611.34485"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Giacomo Vianello, David Morilla-Cabello, Juan Dendarieta Serrano et al. · 🔓 OA
+- [2026] [arXiv] [CoFiNav: VLM-Guided Coarse-to-Fine Semantic Navigation for Open-Ended Last-Mile UAV Delivery](https://doi.org/10.48550/arxiv.2611.32493)  
+  <a href="https://arxiv.org/pdf/2611.32493"><img src="https://img.shields.io/badge/arXiv%202611.32493-b31b1b" alt="arXiv 2611.32493"></a> <a href="https://doi.org/10.48550/arxiv.2611.32493"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Xuanpu Wang, Shun Hu, Bing Li et al. · 🔓 OA
+- [2026] [Mathematics 2026] [A Probabilistic Effective Funnel for UAV Landing Under Navigation Uncertainty and Thrust Bias](https://doi.org/10.3390/math14234314)  
+  <a href="https://doi.org/10.3390/math14234314"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.3390/math14234314"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yuan, Wenming, Shi, Hui, Hu, Xiangshuai et al. · 🔓 OA
 - [2026] [arXiv] [From Sequence to Space: Explicit Spatial Belief with Vision-Language Distillation for Active Geo-Localization](https://doi.org/10.48550/arxiv.2611.25866)  
   <a href="https://arxiv.org/pdf/2611.25866"><img src="https://img.shields.io/badge/arXiv%202611.25866-b31b1b" alt="arXiv 2611.25866"></a> <a href="https://doi.org/10.48550/arxiv.2611.25866"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Ziyang Xu, Peng Han, Hai Zhou · 🔓 OA
 - [2026] [Sensors 2026] [Adaptive Multi-UAV Formation Navigation in Narrow Passages via Reinforcement Learning with Task-Decomposed Hierarchical Training](https://doi.org/10.3390/s26227294)  
@@ -928,6 +950,8 @@
   <a href="https://doi.org/10.3390/s26227255"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.3390/s26227255"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Khujamatov, Ergashevich Halimjon, Doston, Khasanov, Sodikovich, Yusupov Sarvarbek et al. · 🔓 OA
 - [2026] [arXiv] [Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation](https://doi.org/10.48550/arxiv.2611.22883)  
   <a href="https://arxiv.org/pdf/2611.22883"><img src="https://img.shields.io/badge/arXiv%202611.22883-b31b1b" alt="arXiv 2611.22883"></a> <a href="https://doi.org/10.48550/arxiv.2611.22883"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Zijun Zhou, Yanke Sun, Yuhan Zong et al. · 🔓 OA
+- [2026] [RA-L 2026] [ImagineUAV: Aerial Vision-Language Navigation via World-Action Modeling and Kinodynamic Planning](https://doi.org/10.1109/lra.2026.3753841)  
+  <a href="https://arxiv.org/pdf/2606.01205"><img src="https://img.shields.io/badge/arXiv%202606.01205-b31b1b" alt="arXiv 2606.01205"></a> <a href="https://doi.org/10.1109/lra.2026.3753841"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Xuchen Liu, Jiawei Huang, Shihao Xia et al. · ⭐ 12 · 🔓 OA
 - [2026] [Frontiers in Earth Science 2026] [A method for UAV airborne gravimetry based on integrated PPP-RTK/SINS navigation and butterworth filtering](https://doi.org/10.3389/feart.2026.1996475)  
   <a href="https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1996475/pdf"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.3389/feart.2026.1996475"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yang, Mingjie, Wang, Hua, Yang, Hao et al. · 🔓 OA
 - [2026] [arXiv] [ProtoVis-Nav: Prototypical Visual Imagination for Visual-Spatial Aligned UAV Navigation](https://doi.org/10.48550/arxiv.2611.17330)  
@@ -1215,10 +1239,12 @@
 
 <a id="semantic-nav"></a>
 
-## Semantic & Open-Vocabulary Navigation (72)
+## Semantic & Open-Vocabulary Navigation (73)
 
 ### 2026
 
+- [2026] [arXiv] [Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation](https://doi.org/10.48550/arxiv.2611.34915)  
+  <a href="https://arxiv.org/pdf/2611.34915"><img src="https://img.shields.io/badge/arXiv%202611.34915-b31b1b" alt="arXiv 2611.34915"></a> <a href="https://doi.org/10.48550/arxiv.2611.34915"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Sumukh Shrote, Shenbagaraj Kannapiran, Eric Eaton et al. · 🔓 OA
 - [2026] [Journal of Advanced Computational Intellige… 2026] [Semantic-Topological Cognitive Maps for Assistive Indoor Navigation of a Robot Partner](https://doi.org/10.20965/jaciii.2026.p1816)  
   <a href="https://doi.org/10.20965/jaciii.2026.p1816"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.20965/jaciii.2026.p1816"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Anhar Risnumawan, Achmad Fahrul Aji, Raditya Artha Rochmanto et al. · 🔓 OA
 - [2026] [DigitalCommons - Kennesaw State University … 2026] [1380-GRM Traversabiliy-Aware Semantic Navigation for Quadruped Robots](https://digitalcommons.kennesaw.edu/cday/Fall_2026/Masters_Research/14)  
@@ -1362,7 +1388,7 @@
 - [2024] [Demonstrating OK-Robot: What Really Matters in Integrating Open-Knowledge Models for Robotics](https://doi.org/10.15607/rss.2024.xx.091)  
   <a href="https://doi.org/10.15607/rss.2024.xx.091"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://ok-robot.github.io"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://doi.org/10.15607/rss.2024.xx.091"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Peiqi Liu, Yaswanth Orru, Jay Vakil et al. · ⭐ 49 · 🔓 OA
 - [2024] [**CVPR 2024**] [RILA: Reflective and Imaginative Language Agent for Zero-Shot Semantic Audio-Visual Navigation](https://doi.org/10.1109/cvpr52733.2024.01538)  
-  <a href="https://doi.org/10.1109/cvpr52733.2024.01538"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yang, Zeyuan, Lin, Jiageng, Chen, Peihao et al. · ⭐ 21
+  <a href="https://doi.org/10.1109/cvpr52733.2024.01538"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yang, Zeyuan, Lin, Jiageng, Chen, Peihao et al. · ⭐ 22
 
 ### 2023
 
@@ -1444,7 +1470,7 @@
 - [2025] [arXiv] [MG-Nav: Dual-Scale Visual Navigation via Sparse Spatial Memory](https://doi.org/10.48550/arxiv.2511.22609)  
   <a href="https://arxiv.org/pdf/2511.22609"><img src="https://img.shields.io/badge/arXiv%202511.22609-b31b1b" alt="arXiv 2511.22609"></a> <a href="https://doi.org/10.48550/arxiv.2511.22609"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Bo Wang, Jiehong Lin, Chenzhi Liu et al. · 🔓 OA
 - [2025] [**IROS 2025**] [OpenObject-NAV: Open-Vocabulary Object-Oriented Navigation Based on Dynamic Carrier-Relationship Scene Graph](https://doi.org/10.1109/iros60139.2025.11247413)  
-  <a href="https://arxiv.org/pdf/2409.18743"><img src="https://img.shields.io/badge/arXiv%202409.18743-b31b1b" alt="arXiv 2409.18743"></a> <a href="https://OpenObject-Nav.github.io"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://doi.org/10.1109/iros60139.2025.11247413"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yujie Tang, Meiling Wang, Yinan Deng et al. · ⭐ 14 · 🔓 OA
+  <a href="https://arxiv.org/pdf/2409.18743"><img src="https://img.shields.io/badge/arXiv%202409.18743-b31b1b" alt="arXiv 2409.18743"></a> <a href="https://OpenObject-Nav.github.io"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://doi.org/10.1109/iros60139.2025.11247413"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yujie Tang, Meiling Wang, Yinan Deng et al. · ⭐ 16 · 🔓 OA
 - [2025] [**CoRL 2025**] [ObjectReact: Learning Object-Relative Control for Visual Navigation](https://openreview.net/forum?id=thVTNoJ4Lx)  
   <a href="https://openreview.net/pdf?id=thVTNoJ4Lx"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://github.com/oravus/object-react"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/oravus/object-react?label=%E2%AD%90" alt="stars">  · Sourav Garg, Dustin Craggs, Vineeth Bhat et al. · 🔓 OA
 - [2025] [**CoRL 2025**] [Motion Priors Reimagined: Adapting Flat-Terrain Skills for Complex Quadruped Mobility](https://openreview.net/forum?id=JXBm4Xfrvj)  
@@ -1533,12 +1559,16 @@
 
 <a id="social-nav"></a>
 
-## Social Navigation (65)
+## Social Navigation (67)
 
 ### 2026
 
+- [2026] [Frontiers in Robotics and AI 2026] [The prosocial robot navigation charter: a framework based on normative cards](https://doi.org/10.3389/frobt.2026.1794252)  
+  <a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1794252/pdf"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.3389/frobt.2026.1794252"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Anthony G. Francis Jr. · 🔓 OA
 - [2026] [ACM Transactions on Human-Robot Interaction 2026] [Intent Representation and Human Distraction Modulate the Effects of Legible Robot Motion in Hallway Navigation](https://doi.org/10.1145/3871070)  
   <a href="https://arxiv.org/pdf/2609.40158"><img src="https://img.shields.io/badge/arXiv%202609.40158-b31b1b" alt="arXiv 2609.40158"></a> <a href="https://github.com/fluentrobotics/Legible_MPPI"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/fluentrobotics/Legible_MPPI?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.1145/3871070"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Goyal, Pranav, Stratton, Andrew, Mavrogiannis, Christoforos · 🔓 OA
+- [2026] [RA-L 2026] [PEDS: Closed-Loop Benchmarking of Social Navigation Across Pedestrian Behavior Models](https://doi.org/10.1109/lra.2026.3753872)  
+  <a href="https://doi.org/10.1109/lra.2026.3753872"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Duc Tai Nguyen, Volodymyr Shcherbyna, Anh Do Duc et al.
 - [2026] [Third International Conference on Image Pro… 2026] [A deep reinforcement learning-based navigation method enhanced by semantic perception and spatiotemporal prediction](https://doi.org/10.1117/12.3132848)  
   <a href="https://doi.org/10.1117/12.3132848"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Lai, Jialei
 - [2026] [arXiv] [Prediction-Error-Tightened MPC for Socially Compliant Crowd Navigation](https://doi.org/10.48550/arxiv.2611.15781)  
@@ -1691,7 +1721,7 @@
 - [2026] [Figshare 2026] [ContextNav: context-aware navigation through online two-stage exploration with scene graph reasoning](https://doi.org/10.6084/m9.figshare.35023692)  
   <a href="https://www.tandfonline.com/doi/pdf/10.1080/01691864.2026.2753287?needAccess=true"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://github.com/AutoCompSysLab/ContextNav"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/AutoCompSysLab/ContextNav?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.6084/m9.figshare.35023692"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Itthisak Phueaksri, Kawanishi Yasutomo · 🔓 OA
 - [2026] [arXiv] [Compass 1: Towards Open-World and Persistent Embodied Navigation from Monocular RGB Videos](https://doi.org/10.48550/arxiv.2611.12087)  
-  <a href="https://arxiv.org/pdf/2611.12087"><img src="https://img.shields.io/badge/arXiv%202611.12087-b31b1b" alt="arXiv 2611.12087"></a> <a href="https://doi.org/10.48550/arxiv.2611.12087"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Hai Zhang, Siqi Liang, Yanjun Guo et al. · ⭐ 1 · 🔓 OA
+  <a href="https://arxiv.org/pdf/2611.12087"><img src="https://img.shields.io/badge/arXiv%202611.12087-b31b1b" alt="arXiv 2611.12087"></a> <a href="https://doi.org/10.48550/arxiv.2611.12087"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Hai Zhang, Siqi Liang, Yanjun Guo et al. · ⭐ 2 · 🔓 OA
 - [2026] [**ACM MM 2026**] [Soundless but Not Lost: Persistent Audio-Spatial Memory for Semantic Audio-Visual Navigation](https://doi.org/10.1145/3767308.3836109)  
   <a href="https://doi.org/10.1145/3767308.3836109"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1145/3767308.3836109"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Hao Zheng, Ying Zhang · 🔓 OA
 - [2026] [arXiv] [NINJA: A Navigator-Inspector Joint Architecture for Context-Efficient Issue Localization](https://doi.org/10.48550/arxiv.2611.10027)  
@@ -1757,10 +1787,16 @@
 
 <a id="llm-agents"></a>
 
-## LLM / VLM Navigation Agents (118)
+## LLM / VLM Navigation Agents (121)
 
 ### 2026
 
+- [2026] [Frontiers in Computing and Intelligent Systems 2026] [A Review of Pathfinding Algorithms for Modern Open-World Games: Heuristic Optimization, Dynamic Navigation and LLM-RL Adaptive Control](https://doi.org/10.54097/t01jg706)  
+  <a href="https://github.com/shmily244/PathFinding-Optimization"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/shmily244/PathFinding-Optimization?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.54097/t01jg706"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Lin, Zirun
+- [2026] [ChemRxiv 2026] [AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation](https://doi.org/10.26434/chemrxiv.15012903/v1)  
+  <a href="https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012903/v1"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.26434/chemrxiv.15012903/v1"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · G. Manikanta, Priyanshu Kumar, Anubhav Kumar Pandey et al. · 🔓 OA
+- [2026] [arXiv] [Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study](https://doi.org/10.48550/arxiv.2611.32381)  
+  <a href="https://arxiv.org/pdf/2611.32381"><img src="https://img.shields.io/badge/arXiv%202611.32381-b31b1b" alt="arXiv 2611.32381"></a> <a href="https://doi.org/10.48550/arxiv.2611.32381"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Barnabás Juhász, Rolf Pfister · 🔓 OA
 - [2026] [ACM Transactions on Software Engineering an… 2026] [LLM4FL: Multi-Agent Fault Localization via Graph Navigation and Verbal Reasoning](https://doi.org/10.1145/3871043)  
   <a href="https://arxiv.org/pdf/2409.13642"><img src="https://img.shields.io/badge/arXiv%202409.13642-b31b1b" alt="arXiv 2409.13642"></a> <a href="https://doi.org/10.1145/3871043"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Rafi, Md Nakhla, Kim, Dong Jae, Chen, Tse-Hsun (Peter) et al. · ⭐ 33 · 🔓 OA
 - [2026] [arXiv] [NereidVLA: Learning to Understand and Navigate the Underwater World](https://doi.org/10.48550/arxiv.2611.24864)  
@@ -1991,7 +2027,7 @@
 - [2025] [2025 Joint International Conference on Auto… 2025] [LLM Coach: Reward Shaping for Reinforcement Learning-Based Navigation Agent](https://doi.org/10.1109/icaisisas64483.2025.11051677)  
   <a href="https://doi.org/10.1109/icaisisas64483.2025.11051677"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Yifan, Hu, Bin-Bin, Hu, Bowen, Yuan et al. · ⭐ 2
 - [2025] [**ICRA 2025**] [VLM-GroNav: Robot Navigation Using Physically Grounded Vision-Language Models in Outdoor Environments](https://doi.org/10.1109/icra55743.2025.11128264)  
-  <a href="https://arxiv.org/pdf/2409.20445"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1109/icra55743.2025.11128264"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Elnoor, Mohamed, Weerakoon, Kasun, Seneviratne, Gershom et al. · ⭐ 27 · 🔓 OA
+  <a href="https://arxiv.org/pdf/2409.20445"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.1109/icra55743.2025.11128264"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Elnoor, Mohamed, Weerakoon, Kasun, Seneviratne, Gershom et al. · ⭐ 28 · 🔓 OA
 
 ### 2024
 
@@ -2010,14 +2046,16 @@
 
 <a id="other"></a>
 
-## Other (169)
+## Other (170)
 
 ### 2026
 
+- [2026] [**AIJ 2026**] [Development of Low-Cost Autonomous Mobile Robot Navigation System for Indoor Industrial Logistics](https://doi.org/10.25139/ijair.v8i2.12800)  
+  <a href="https://doi.org/10.25139/ijair.v8i2.12800"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.25139/ijair.v8i2.12800"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Prathama, Aditya Heru, Irawan, Joki, Irawan, Jo'el Evander Nathanael · 🔓 OA
 - [2026] [arXiv] [Collision-Free Is Not Enough: Passage-Conditioned Navigation for Wheeled-Legged Robots](https://doi.org/10.48550/arxiv.2611.25788)  
   <a href="https://arxiv.org/pdf/2611.25788"><img src="https://img.shields.io/badge/arXiv%202611.25788-b31b1b" alt="arXiv 2611.25788"></a> <a href="https://doi.org/10.48550/arxiv.2611.25788"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Wai Ka Sun, Waiyiu Pong, Bowen Wang · 🔓 OA
 - [2026] [arXiv] [Demonstration-Free Skill Composition for Navigation and Manipulation](https://doi.org/10.48550/arxiv.2611.25462)  
-  <a href="https://arxiv.org/pdf/2611.25462"><img src="https://img.shields.io/badge/arXiv%202611.25462-b31b1b" alt="arXiv 2611.25462"></a> <a href="https://doi.org/10.48550/arxiv.2611.25462"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Madeleine Nouri, Gelareh Mohammadi, Francisco Cruz · 🔓 OA
+  <a href="https://arxiv.org/pdf/2611.25462"><img src="https://img.shields.io/badge/arXiv%202611.25462-b31b1b" alt="arXiv 2611.25462"></a> <a href="https://github.com/madeleinenouri/acra-skill-composition"><img src="https://img.shields.io/badge/code-0f9d58?logo=github" alt="code"></a> <img src="https://img.shields.io/github/stars/madeleinenouri/acra-skill-composition?label=%E2%AD%90" alt="stars"> <a href="https://doi.org/10.48550/arxiv.2611.25462"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Madeleine Nouri, Gelareh Mohammadi, Francisco Cruz · 🔓 OA
 - [2026] [Geomatics 2026] [A Bio-Inspired Geomagnetic Navigation Method Based on Hybrid Reinforcement Learning and Greedy Descent](https://doi.org/10.3390/geomatics6060147)  
   <a href="https://doi.org/10.3390/geomatics6060147"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://doi.org/10.3390/geomatics6060147"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Guo, Jiaojiao, Yang, Binfeng, Ji, Xiaolin et al. · 🔓 OA
 - [2026] [arXiv] [AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://huggingface.co/papers/2611.26613)  
@@ -2338,7 +2376,7 @@
 - [2020] [Assistive System for Navigating Complex Realistic Simulated World Using Reinforcement Learning](https://doi.org/10.1109/ijcnn48605.2020.9207716)  
   <a href="https://doi.org/10.1109/ijcnn48605.2020.9207716"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Faruk Ahmed, Md Sultan Mahmud, Mohammed Yeasin · ⭐ 1
 - [2020] [**IJRR 2020**] [Distributed multi-robot collision avoidance via deep reinforcement learning for navigation in complex scenarios](https://doi.org/10.1177/0278364920916531)  
-  <a href="https://arxiv.org/pdf/1808.03841"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://sites.google.com/view/hybridmrca"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://doi.org/10.1177/0278364920916531"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Tingxiang Fan, Pinxin Long, Wenxi Liu et al. · ⭐ 373 · 🔓 OA
+  <a href="https://arxiv.org/pdf/1808.03841"><img src="https://img.shields.io/badge/PDF-b31b1b" alt="PDF"></a> <a href="https://sites.google.com/view/hybridmrca"><img src="https://img.shields.io/badge/project-2f6fb2" alt="project"></a> <a href="https://doi.org/10.1177/0278364920916531"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Tingxiang Fan, Pinxin Long, Wenxi Liu et al. · ⭐ 375 · 🔓 OA
 - [2020] [Collision-free Navigation of Human-centered Robots via Markov Games](https://doi.org/10.1109/icra40945.2020.9196810)  
   <a href="https://doi.org/10.1109/icra40945.2020.9196810"><img src="https://img.shields.io/badge/DOI-6b6659" alt="DOI"></a>  · Guo Ye, Qinjie Lin, Tzung-Han Juang et al. · ⭐ 4
 - [2020] [Autonomous mapping and navigation of an unknown environment using a reinforcement learning approach](https://essay.utwente.nl/85300/)  
@@ -2445,4 +2483,4 @@ Open an [issue](../../issues) with the paper link and we'll fold it in. The whol
 
 ---
 
-*Auto-generated. Last update: 2026-11-23 11:07 UTC*
+*Auto-generated. Last update: 2026-11-30 11:59 UTC*
